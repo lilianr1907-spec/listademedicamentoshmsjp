@@ -1,0 +1,2614 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Medicamentos Padronizados</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f7fa;
+      color: #333;
+    }
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      color: #2c5282;
+      margin-bottom: 24px;
+    }
+    .search-container {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    #search {
+      width: 100%;
+      max-width: 500px;
+      padding: 12px 20px;
+      font-size: 16px;
+      border: 1px solid #ddd;
+      border-radius: 25px;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    #search:focus {
+      border-color: #2c5282;
+      box-shadow: 0 0 0 3px rgba(44, 82, 130, 0.2);
+      outline: none;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      overflow: hidden;
+      border-radius: 8px;
+    }
+    thead {
+      background-color: #2c5282;
+      color: #fff;
+    }
+    th, td {
+      padding: 12px 15px;
+      text-align: left;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 14px;
+      word-wrap: break-word;
+    }
+    tbody tr:nth-of-type(even) {
+        background-color: #f8fafc;
+    }
+    tbody tr:hover {
+      background-color: #edf2f7;
+    }
+    /* Responsive table */
+    @media screen and (max-width: 768px) {
+        table, thead, tbody, th, td, tr {
+            display: block;
+        }
+        thead tr {
+            position: absolute;
+            top: -9999px;
+            left: -9999px;
+        }
+        tr {
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        td {
+            border: none;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 50%;
+            text-align: right;
+        }
+        td:before {
+            position: absolute;
+            left: 10px;
+            width: 45%;
+            padding-right: 10px;
+            white-space: nowrap;
+            text-align: left;
+            font-weight: bold;
+            content: attr(data-label);
+        }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Lista de Medicamentos Padronizados</h1>
+    <div class="search-container">
+      <input type="text" id="search" placeholder="🔍 Pesquisar medicamento...">
+    </div>
+    <table id="medTable">
+      <thead>
+        <tr>
+          <th>Prescrição</th>
+          <th>Insumo</th>
+          <th>Medicamento</th>
+          <th>Concentração</th>
+          <th>Forma Farmacêutica</th>
+          <th>Observações</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+<td data-label="Prescrição">78909471</td>
+<td data-label="Insumo">100411</td>
+<td data-label="Medicamento">ACETATO DE RETINOL (VITAMINA A) + COLECALCIFEROL (VITAMINA D3)</td>
+<td data-label="Concentração">50.000 UI +10.000 UI/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 20ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78942805</td>
+<td data-label="Insumo">100413</td>
+<td data-label="Medicamento">ACETILCISTEINA</td>
+<td data-label="Concentração">100 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 3ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908626</td>
+<td data-label="Insumo">100412</td>
+<td data-label="Medicamento">ACETILCISTEINA</td>
+<td data-label="Concentração">200 MG/5G -</td>
+<td data-label="Forma Farmacêutica">ENVOLTÓRIO 5G (SACHÊ)</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">100416</td>
+<td data-label="Insumo">100416</td>
+<td data-label="Medicamento">ACICLOVIR</td>
+<td data-label="Concentração">200MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO </td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">29</td>
+<td data-label="Insumo">100417</td>
+<td data-label="Medicamento">ACICLOVIR</td>
+<td data-label="Concentração">250MG</td>
+<td data-label="Forma Farmacêutica">AMPOLA 10ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">38</td>
+<td data-label="Insumo">100418</td>
+<td data-label="Medicamento">ACIDO ACETILSALICILICO</td>
+<td data-label="Concentração">100MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">49</td>
+<td data-label="Insumo">100420</td>
+<td data-label="Medicamento">ACIDO ASCORBICO (VITAMINA C)</td>
+<td data-label="Concentração">100MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">100422</td>
+<td data-label="Insumo">100422</td>
+<td data-label="Medicamento">ACIDO FOLICO</td>
+<td data-label="Concentração">0,2MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 30ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">100423</td>
+<td data-label="Insumo">100423</td>
+<td data-label="Medicamento">ACIDO FOLICO</td>
+<td data-label="Concentração">5MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908630</td>
+<td data-label="Insumo">120535</td>
+<td data-label="Medicamento">ACIDO GRAXO ESSENCIAL VIT A/VIT E</td>
+<td data-label="Concentração">500UI VIT A + 5MG VIT E POR ML</td>
+<td data-label="Forma Farmacêutica">FRASCO COM 100 OU 200ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">81</td>
+<td data-label="Insumo">100428</td>
+<td data-label="Medicamento">ACIDO TRANEXAMICO</td>
+<td data-label="Concentração">250MG/5MLl</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909379</td>
+<td data-label="Insumo">120298</td>
+<td data-label="Medicamento">ACIDO URSODESOXICOLICO</td>
+<td data-label="Concentração">50MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">100429</td>
+<td data-label="Insumo">100429</td>
+<td data-label="Medicamento">ACIDO VALPROICO</td>
+<td data-label="Concentração">250MG</td>
+<td data-label="Forma Farmacêutica">CAPSULA</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">92</td>
+<td data-label="Insumo">100430</td>
+<td data-label="Medicamento">ACIDO VALPROICO</td>
+<td data-label="Concentração">50MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">95</td>
+<td data-label="Insumo">100432</td>
+<td data-label="Medicamento">ADENOSINA</td>
+<td data-label="Concentração">3MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908618</td>
+<td data-label="Insumo">100433</td>
+<td data-label="Medicamento">ADRENALINA</td>
+<td data-label="Concentração">1 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">98</td>
+<td data-label="Insumo">100434</td>
+<td data-label="Medicamento">AGUA DESTILADA</td>
+<td data-label="Concentração"></td>
+<td data-label="Forma Farmacêutica">FLACONETE 10ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">101</td>
+<td data-label="Insumo">100435</td>
+<td data-label="Medicamento">AGUA DESTILADA</td>
+<td data-label="Concentração"></td>
+<td data-label="Forma Farmacêutica">FRASCO COM 1000 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">113</td>
+<td data-label="Insumo">114942</td>
+<td data-label="Medicamento">ALBENDAZOL</td>
+<td data-label="Concentração">40 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 10 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">120</td>
+<td data-label="Insumo">100437</td>
+<td data-label="Medicamento">ALBUMINA HUMANA</td>
+<td data-label="Concentração">20% - 10G</td>
+<td data-label="Forma Farmacêutica">FRASCO 50 ML</td>
+<td data-label="Observações">Medicamento termolábil. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">937</td>
+<td data-label="Insumo">100439</td>
+<td data-label="Medicamento">ALFENTANILA, CLORIDRATO DE</td>
+<td data-label="Concentração">0,544 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">100442</td>
+<td data-label="Insumo">100442</td>
+<td data-label="Medicamento">ALOPURINOL</td>
+<td data-label="Concentração">300MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">133</td>
+<td data-label="Insumo">100443</td>
+<td data-label="Medicamento">ALPROSTADIL</td>
+<td data-label="Concentração">20MCG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO/AMPOLA</td>
+<td data-label="Observações">Medicamento termolábil. Uso exclusivo setor UTI Neonatal.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908632</td>
+<td data-label="Insumo">100444</td>
+<td data-label="Medicamento">ALTEPLASE</td>
+<td data-label="Concentração">50MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO/AMPOLA</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">137</td>
+<td data-label="Insumo">100447</td>
+<td data-label="Medicamento">AMICACINA, SULFATO DE</td>
+<td data-label="Concentração">250MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">166</td>
+<td data-label="Insumo">100450</td>
+<td data-label="Medicamento">AMINOFILINA</td>
+<td data-label="Concentração">24MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 10 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">941</td>
+<td data-label="Insumo">100451</td>
+<td data-label="Medicamento">AMIODARONA, CLORIDRATO DE</td>
+<td data-label="Concentração">200MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO UNITÁRIO</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">170</td>
+<td data-label="Insumo">100452</td>
+<td data-label="Medicamento">AMIODARONA, CLORIDRATO DE</td>
+<td data-label="Concentração">50 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 3 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">171</td>
+<td data-label="Insumo">100453</td>
+<td data-label="Medicamento">AMITRIPTILINA, CLORIDRATO DE</td>
+<td data-label="Concentração">25MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">100454</td>
+<td data-label="Insumo">100454</td>
+<td data-label="Medicamento">AMOXICILINA</td>
+<td data-label="Concentração">50MG/ML</td>
+<td data-label="Forma Farmacêutica">SUSPENSÃO ORAL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">175</td>
+<td data-label="Insumo">100459</td>
+<td data-label="Medicamento">AMOXICILINA + CLAVULANATO DE POTASSIO</td>
+<td data-label="Concentração">500 MG + 125 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento fotosenssível.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">176</td>
+<td data-label="Insumo">100457</td>
+<td data-label="Medicamento">AMOXICILINA + CLAVULANATO DE POTASSIO</td>
+<td data-label="Concentração">50 MG+12,5 MG/ML</td>
+<td data-label="Forma Farmacêutica">SUSPENSÃO ORAL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">244</td>
+<td data-label="Insumo">100460</td>
+<td data-label="Medicamento">AMPICILINA</td>
+<td data-label="Concentração">1G</td>
+<td data-label="Forma Farmacêutica">FRASCO-AMPOLA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">251</td>
+<td data-label="Insumo">100463</td>
+<td data-label="Medicamento">AMPICILINA SÓDICA + SULBACTAM</td>
+<td data-label="Concentração">1G+ 0,5G</td>
+<td data-label="Forma Farmacêutica">FRASCO-AMPOLA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">3419</td>
+<td data-label="Insumo">100465</td>
+<td data-label="Medicamento">ANLODIPINO, BESILATO</td>
+<td data-label="Concentração">5 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">289</td>
+<td data-label="Insumo">100466</td>
+<td data-label="Medicamento">ATENOLOL</td>
+<td data-label="Concentração">50MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">291</td>
+<td data-label="Insumo">100469</td>
+<td data-label="Medicamento">ATROPINA, SULFATO DE</td>
+<td data-label="Concentração">0,5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">138293</td>
+<td data-label="Medicamento">ATROPINA, SULFATO DE</td>
+<td data-label="Concentração">1%</td>
+<td data-label="Forma Farmacêutica">SOLUÇÃO OFTALMOLÓGICA</td>
+<td data-label="Observações">Medicamento indisponível (em processo de aquisição).</td>
+</tr>
+<tr>
+<td data-label="Prescrição">100470</td>
+<td data-label="Insumo">100470</td>
+<td data-label="Medicamento">AZITROMICINA</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">100472</td>
+<td data-label="Insumo">100472</td>
+<td data-label="Medicamento">AZITROMICINA</td>
+<td data-label="Concentração">600 MG </td>
+<td data-label="Forma Farmacêutica">SUSPENSÃO ORAL 15 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">100471</td>
+<td data-label="Medicamento">AZITROMICINA</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">FRASCO AMPOLA</td>
+<td data-label="Observações">Medicamento indisponível (em processo de aquisição). Uso exclusivo para pediatria.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">5892</td>
+<td data-label="Insumo">111583</td>
+<td data-label="Medicamento">AZUL DE METILENO</td>
+<td data-label="Concentração">1%</td>
+<td data-label="Forma Farmacêutica">SOLUÇÃO AQUOSA</td>
+<td data-label="Observações">Medicamento manipulado. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">3297</td>
+<td data-label="Insumo">100474</td>
+<td data-label="Medicamento">BACCILUS CEREUS</td>
+<td data-label="Concentração">1.000.000 UI</td>
+<td data-label="Forma Farmacêutica">FRASCO / FLACONETE 5 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2783</td>
+<td data-label="Insumo">100475</td>
+<td data-label="Medicamento">BARIO, SULFATO DE</td>
+<td data-label="Concentração">100% - 1 G</td>
+<td data-label="Forma Farmacêutica">COPO C/ 150 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908076</td>
+<td data-label="Insumo">100476</td>
+<td data-label="Medicamento">BECLOMETASONA, DIPROPIONATO</td>
+<td data-label="Concentração">250 MCG/DOSE</td>
+<td data-label="Forma Farmacêutica">AEROSOL SPRAY C/ ESPACADOR</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">311</td>
+<td data-label="Insumo">100477</td>
+<td data-label="Medicamento">BECLOMETASONA, DIPROPIONATO DE</td>
+<td data-label="Concentração">0,4 MG/ML</td>
+<td data-label="Forma Farmacêutica">FLACONETE</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5206</td>
+<td data-label="Insumo">100479</td>
+<td data-label="Medicamento">BENZILPENICILINA BENZATINA</td>
+<td data-label="Concentração">1.200.000 UI</td>
+<td data-label="Forma Farmacêutica">FRASCO-AMPOLA 5 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">316</td>
+<td data-label="Insumo">100482</td>
+<td data-label="Medicamento">BENZILPENICILINA POTASSICA CRISTALINA PURIFICADA</td>
+<td data-label="Concentração">5.000.000 UI </td>
+<td data-label="Forma Farmacêutica">FRASCO-AMPOLA 10 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78916450</td>
+<td data-label="Insumo">133566</td>
+<td data-label="Medicamento">BESILATO DE CISATRACURIO</td>
+<td data-label="Concentração">2 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5ML</td>
+<td data-label="Observações">Medicamento termolábil. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">380</td>
+<td data-label="Insumo">100484</td>
+<td data-label="Medicamento">BETAMETASONA, ACETATO DE + BETAMETASONA, FOSFATO DISSODICO DE</td>
+<td data-label="Concentração">3 MG + 3 MG</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">409</td>
+<td data-label="Insumo">100486</td>
+<td data-label="Medicamento">BICARBONATO DE SODIO</td>
+<td data-label="Concentração">8,40%</td>
+<td data-label="Forma Farmacêutica">BOLSA FLEXIVEL 250 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">389</td>
+<td data-label="Insumo">100485</td>
+<td data-label="Medicamento">BICARBONATO DE SODIO</td>
+<td data-label="Concentração">8,40%</td>
+<td data-label="Forma Farmacêutica">FLACONETE 10 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">417</td>
+<td data-label="Insumo">100487</td>
+<td data-label="Medicamento">BIPERIDENO</td>
+<td data-label="Concentração">2 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">416</td>
+<td data-label="Insumo">100488</td>
+<td data-label="Medicamento">BIPERIDENO</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">419</td>
+<td data-label="Insumo">100489</td>
+<td data-label="Medicamento">BISACODIL</td>
+<td data-label="Concentração">5 MG</td>
+<td data-label="Forma Farmacêutica">DRÁGEA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78916449</td>
+<td data-label="Insumo">133565</td>
+<td data-label="Medicamento">BROMETO DE ROCURÔNIO</td>
+<td data-label="Concentração">10 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5 ML</td>
+<td data-label="Observações">Medicamento termolábil. Uso exclusivo para o setor Centro Cirúrgico.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">4064</td>
+<td data-label="Insumo">100492</td>
+<td data-label="Medicamento">BROMOPRIDA</td>
+<td data-label="Concentração">4 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 20 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">448</td>
+<td data-label="Insumo">100493</td>
+<td data-label="Medicamento">BROMOPRIDA</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909213</td>
+<td data-label="Insumo">100498</td>
+<td data-label="Medicamento">BUPIVACAINA CLORIDRATO 0,5% ISOBARICA</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 4 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909214</td>
+<td data-label="Insumo">100499</td>
+<td data-label="Medicamento">BUPIVACAINA, CLORIDRATO DE 0,5%</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 20 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909215</td>
+<td data-label="Insumo">100501</td>
+<td data-label="Medicamento">BUPIVACAINA, CLORIDRATO DE 0,5% PESADA + GLICOSE</td>
+<td data-label="Concentração">5 MG +80 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 4 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908317</td>
+<td data-label="Insumo">100503</td>
+<td data-label="Medicamento">CABERGOLINA</td>
+<td data-label="Concentração">0,5MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">3147</td>
+<td data-label="Insumo">105357</td>
+<td data-label="Medicamento">CAFEINA</td>
+<td data-label="Concentração">10 MG/ML</td>
+<td data-label="Forma Farmacêutica">SOLUCAO FRASCO 30 mL</td>
+<td data-label="Observações">Medicamento manipulado. Disponibilidade em 48 horas mediante a solicitação. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">78925129</td>
+<td data-label="Insumo">136805</td>
+<td data-label="Medicamento">CAFEINA, CITRATO DE </td>
+<td data-label="Concentração">20 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1 ML</td>
+<td data-label="Observações">Medicamento indisponível (em processo de aquisição).</td>
+</tr>
+<tr>
+<td data-label="Prescrição">3204</td>
+<td data-label="Insumo">100504</td>
+<td data-label="Medicamento">CAPTOPRIL</td>
+<td data-label="Concentração">25 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">508</td>
+<td data-label="Insumo">100506</td>
+<td data-label="Medicamento">CARBAMAZEPINA</td>
+<td data-label="Concentração">200 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">509</td>
+<td data-label="Insumo">100505</td>
+<td data-label="Medicamento">CARBAMAZEPINA</td>
+<td data-label="Concentração">2% - 20 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 100ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">519</td>
+<td data-label="Insumo">100512</td>
+<td data-label="Medicamento">CARVAO ATIVADO</td>
+<td data-label="Concentração"></td>
+<td data-label="Forma Farmacêutica">ENVELOPE 10G</td>
+<td data-label="Observações">Medicamento manipulado. Disponibilidade em 48 horas mediante a solicitação. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">3121</td>
+<td data-label="Insumo">100515</td>
+<td data-label="Medicamento">CEFALEXINA</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">CAPSÚLA </td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">532</td>
+<td data-label="Insumo">100516</td>
+<td data-label="Medicamento">CEFALEXINA</td>
+<td data-label="Concentração">50 MG/1ML</td>
+<td data-label="Forma Farmacêutica">SUSPENSÃO ORAL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">539</td>
+<td data-label="Insumo">100518</td>
+<td data-label="Medicamento">CEFAZOLINA SODICA</td>
+<td data-label="Concentração">1 G</td>
+<td data-label="Forma Farmacêutica">FRASCO AMPOLA C/ 2 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908634</td>
+<td data-label="Insumo">100519</td>
+<td data-label="Medicamento">CEFEPIMA</td>
+<td data-label="Concentração">1 G</td>
+<td data-label="Forma Farmacêutica">FRASCO AMPOLA 3ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">547</td>
+<td data-label="Insumo">100522</td>
+<td data-label="Medicamento">CEFTAZIDIMA</td>
+<td data-label="Concentração">1 G</td>
+<td data-label="Forma Farmacêutica">FRASCO AMPOLA 10ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">551</td>
+<td data-label="Insumo">100524</td>
+<td data-label="Medicamento">CEFTRIAXONA SODICA</td>
+<td data-label="Concentração">1 G</td>
+<td data-label="Forma Farmacêutica">FRASCO AMPOLA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">591</td>
+<td data-label="Insumo">100528</td>
+<td data-label="Medicamento">CETOPROFENO</td>
+<td data-label="Concentração">100 MG</td>
+<td data-label="Forma Farmacêutica">FRASCO AMPOLA PÓ</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5205</td>
+<td data-label="Insumo">100529</td>
+<td data-label="Medicamento">CETOROLACO, TROMETAMOL</td>
+<td data-label="Concentração">30 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1 ML</td>
+<td data-label="Observações">Uso exclusivo para o setor centro cirúrgico e pediatria.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">651</td>
+<td data-label="Insumo">100535</td>
+<td data-label="Medicamento">CIPROFLOXACINO</td>
+<td data-label="Concentração">2 MG/ML</td>
+<td data-label="Forma Farmacêutica">BOLSA 100 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">652</td>
+<td data-label="Insumo">100536</td>
+<td data-label="Medicamento">CIPROFLOXACINO</td>
+<td data-label="Concentração">3,5 MG/ML</td>
+<td data-label="Forma Farmacêutica">SOLUÇÃO OFTALMOLÓGICA 5ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5925</td>
+<td data-label="Insumo">100537</td>
+<td data-label="Medicamento">CIPROFLOXACINO</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">683</td>
+<td data-label="Insumo">100539</td>
+<td data-label="Medicamento">CLARITROMICINA</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78948570</td>
+<td data-label="Insumo"></td>
+<td data-label="Medicamento">CLARITROMICINA</td>
+<td data-label="Concentração">50 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO</td>
+<td data-label="Observações">Medicamento indisponível (em processo de aquisição).</td>
+</tr>
+<tr>
+<td data-label="Prescrição">704</td>
+<td data-label="Insumo">100542</td>
+<td data-label="Medicamento">CLINDAMICINA, FOSFATO DE</td>
+<td data-label="Concentração">150 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 4 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">732</td>
+<td data-label="Insumo">100545</td>
+<td data-label="Medicamento">CLONAZEPAM</td>
+<td data-label="Concentração">2,5 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">3403</td>
+<td data-label="Insumo">100547</td>
+<td data-label="Medicamento">CLONIDINA</td>
+<td data-label="Concentração">0,150 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">734</td>
+<td data-label="Insumo">100548</td>
+<td data-label="Medicamento">CLONIDINA S/ CONSERVANTES</td>
+<td data-label="Concentração">0,150 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">4022</td>
+<td data-label="Insumo">100549</td>
+<td data-label="Medicamento">CLOPIDOGREL, BISSULFATO DE</td>
+<td data-label="Concentração">75 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1023</td>
+<td data-label="Insumo">100550</td>
+<td data-label="Medicamento">CLORANFENICOL + COLAGENASE</td>
+<td data-label="Concentração">0,01G+0,6UI</td>
+<td data-label="Forma Farmacêutica">POMADA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">790</td>
+<td data-label="Insumo">100555</td>
+<td data-label="Medicamento">CLORETO DE POTÁSSIO</td>
+<td data-label="Concentração">19,10%</td>
+<td data-label="Forma Farmacêutica">FLACONETE 10 ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição"></td>
+<td data-label="Insumo">137066</td>
+<td data-label="Medicamento">CLORETO DE POTÁSSIO</td>
+<td data-label="Concentração">60 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO C/ 100 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">909</td>
+<td data-label="Insumo">100556</td>
+<td data-label="Medicamento">CLORETO DE SÓDIO</td>
+<td data-label="Concentração">0,90%</td>
+<td data-label="Forma Farmacêutica">FLACONETE 10 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">900</td>
+<td data-label="Insumo">100558</td>
+<td data-label="Medicamento">CLORETO DE SÓDIO</td>
+<td data-label="Concentração">0,9% SPGV</td>
+<td data-label="Forma Farmacêutica">BOLSA 100 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">899</td>
+<td data-label="Insumo">100557</td>
+<td data-label="Medicamento">CLORETO DE SÓDIO</td>
+<td data-label="Concentração">0,9% SPGV</td>
+<td data-label="Forma Farmacêutica">BOLSA 1000 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">923</td>
+<td data-label="Insumo">100559</td>
+<td data-label="Medicamento">CLORETO DE SÓDIO</td>
+<td data-label="Concentração">0,9% SPGV</td>
+<td data-label="Forma Farmacêutica">BOLSA 250 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">908</td>
+<td data-label="Insumo">100560</td>
+<td data-label="Medicamento">CLORETO DE SÓDIO</td>
+<td data-label="Concentração">0,9% SPGV</td>
+<td data-label="Forma Farmacêutica">BOLSA 500 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">903</td>
+<td data-label="Insumo">100561</td>
+<td data-label="Medicamento">CLORETO DE SÓDIO</td>
+<td data-label="Concentração">20,00%</td>
+<td data-label="Forma Farmacêutica">FLACONETE 10 ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">1010</td>
+<td data-label="Insumo">100564</td>
+<td data-label="Medicamento">CLORPROMAZINA, CLORIDRATO DE</td>
+<td data-label="Concentração">25 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1002</td>
+<td data-label="Insumo">100566</td>
+<td data-label="Medicamento">CLORPROMAZINA, CLORIDRATO DE</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">100568</td>
+<td data-label="Insumo">100568</td>
+<td data-label="Medicamento">CODEÍNA, FOSFATO</td>
+<td data-label="Concentração">30 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">5108</td>
+<td data-label="Insumo">100570</td>
+<td data-label="Medicamento">"COMPLEXO B - TIAMINA+RIBOFLAVINA+FOSFATO DE SODIO+
+NICOTINAMIDA+PIRIDOXINA+PANTOTENATO DE CALCIO"</td>
+<td data-label="Concentração">"4MG + 1MG + 2MG + 
+20MG + 3MG / ML"</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição"></td>
+<td data-label="Insumo">100692</td>
+<td data-label="Medicamento">CONTRASTE IODADO NÃO IÔNICO</td>
+<td data-label="Concentração"></td>
+<td data-label="Forma Farmacêutica">FRASCO 50ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909217</td>
+<td data-label="Insumo">111185</td>
+<td data-label="Medicamento">DAPTOMICINA</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica"></td>
+<td data-label="Observações">Medicamento termolábil. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">135368</td>
+<td data-label="Medicamento">DARUNAVIR</td>
+<td data-label="Concentração">800 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">CESAF - PEP/Profilaxia pós exposição sexual (MS/SESA/PR). Tratamento disponibilizado integralmente . Medicamento não fracionado. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">1085</td>
+<td data-label="Insumo">100574</td>
+<td data-label="Medicamento">DESLANOSÍDEO</td>
+<td data-label="Concentração">0,2 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1098</td>
+<td data-label="Insumo">100577</td>
+<td data-label="Medicamento">DEXAMETASONA</td>
+<td data-label="Concentração">1 MG/G</td>
+<td data-label="Forma Farmacêutica">CREME DERMATOLÓGICO 10 G</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1119</td>
+<td data-label="Insumo">100578</td>
+<td data-label="Medicamento">DEXAMETASONA</td>
+<td data-label="Concentração">4 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2,5ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1125</td>
+<td data-label="Insumo">100580</td>
+<td data-label="Medicamento">DEXCLORFENIRAMINA</td>
+<td data-label="Concentração">0,4 MG/ML</td>
+<td data-label="Forma Farmacêutica">SOLUÇÃO ORAL 100 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">137065</td>
+<td data-label="Medicamento">DEXMEDETOMIDINA, CLORIDRATO</td>
+<td data-label="Concentração">100 MCG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2 ML</td>
+<td data-label="Observações">Medicamento indisponível (em processo de aquisição). Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1130</td>
+<td data-label="Insumo">100583</td>
+<td data-label="Medicamento">DIAZEPAM</td>
+<td data-label="Concentração">5 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1132</td>
+<td data-label="Insumo">100584</td>
+<td data-label="Medicamento">DIAZEPAM</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">5869</td>
+<td data-label="Insumo">100585</td>
+<td data-label="Medicamento">DICLOFENACO DE SÓDIO</td>
+<td data-label="Concentração">75 MG/3ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 3 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1180</td>
+<td data-label="Insumo">100587</td>
+<td data-label="Medicamento">DIGOXINA</td>
+<td data-label="Concentração">0,25 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição"></td>
+<td data-label="Insumo">139609</td>
+<td data-label="Medicamento">DIMENIDRINATO + VIT B6 + GLICOSE + FRUTOSE</td>
+<td data-label="Concentração"></td>
+<td data-label="Forma Farmacêutica">FRASCO 10ML</td>
+<td data-label="Observações">Medicamento indisponível (em processo de aquisição).</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1194</td>
+<td data-label="Insumo">100593</td>
+<td data-label="Medicamento">DIMETICONA</td>
+<td data-label="Concentração">40 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5901</td>
+<td data-label="Insumo">101429</td>
+<td data-label="Medicamento">DIPIRONA</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1235</td>
+<td data-label="Insumo">100595</td>
+<td data-label="Medicamento">DIPIRONA</td>
+<td data-label="Concentração">500 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5875</td>
+<td data-label="Insumo">100596</td>
+<td data-label="Medicamento">DIPIRONA</td>
+<td data-label="Concentração">500 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 10 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">959</td>
+<td data-label="Insumo">100599</td>
+<td data-label="Medicamento">DOBUTAMINA</td>
+<td data-label="Concentração">12,5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 20 ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">5094</td>
+<td data-label="Insumo">100600</td>
+<td data-label="Medicamento">DOMPERIDONA</td>
+<td data-label="Concentração">1 MG/ML</td>
+<td data-label="Forma Farmacêutica">SUSPENSÃO ORAL 100ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1248</td>
+<td data-label="Insumo">100601</td>
+<td data-label="Medicamento">DOPAMINA</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 10ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">100602</td>
+<td data-label="Insumo">100602</td>
+<td data-label="Medicamento">DOXICICLINA</td>
+<td data-label="Concentração">100 MG</td>
+<td data-label="Forma Farmacêutica">DRAGEA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1275</td>
+<td data-label="Insumo">100603</td>
+<td data-label="Medicamento">DROPERIDOL</td>
+<td data-label="Concentração">2,5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998. Uso exclusivo setor Centro Cirúrgico.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">2797</td>
+<td data-label="Insumo">100604</td>
+<td data-label="Medicamento">EFEDRINA</td>
+<td data-label="Concentração">50 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">100606</td>
+<td data-label="Insumo">100606</td>
+<td data-label="Medicamento">ENALAPRIL, MALEATO DE</td>
+<td data-label="Concentração">20 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1281</td>
+<td data-label="Insumo">100607</td>
+<td data-label="Medicamento">ENOXAPARINA SÓDICA</td>
+<td data-label="Concentração">20 MG</td>
+<td data-label="Forma Farmacêutica">SERINGA PREENCHIDA 0,2ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">1282</td>
+<td data-label="Insumo">100608</td>
+<td data-label="Medicamento">ENOXAPARINA SÓDICA</td>
+<td data-label="Concentração">40 MG</td>
+<td data-label="Forma Farmacêutica">SERINGA PREENCHIDA 0,4ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">6027</td>
+<td data-label="Insumo">102671</td>
+<td data-label="Medicamento">ENXAGUATÓRIO BUCAL C/ CLOREXIDINA 0,12%</td>
+<td data-label="Concentração">0,12%</td>
+<td data-label="Forma Farmacêutica">FRASCO C/ 250 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78926996</td>
+<td data-label="Insumo">135861</td>
+<td data-label="Medicamento">ESCETAMINA, CLORIDRATO DE</td>
+<td data-label="Concentração">50 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA C/ 2 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1356</td>
+<td data-label="Insumo">100615</td>
+<td data-label="Medicamento">ESPIRONOLACTONA</td>
+<td data-label="Concentração">25 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">131628</td>
+<td data-label="Medicamento">ETAMBUTOL </td>
+<td data-label="Concentração">400 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">CESAF - Tuberculose (MS/SESA/PR). Disponibilidade conforme solicitação. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">963</td>
+<td data-label="Insumo">100621</td>
+<td data-label="Medicamento">ETILEFRINA</td>
+<td data-label="Concentração">10 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1451</td>
+<td data-label="Insumo">100623</td>
+<td data-label="Medicamento">ETOMIDATO</td>
+<td data-label="Concentração">2 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 10ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">78925119</td>
+<td data-label="Insumo">137231</td>
+<td data-label="Medicamento">FENILEFRINA</td>
+<td data-label="Concentração">10 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações">Medicamento indisponível (em processo de aquisição).</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1472</td>
+<td data-label="Insumo">100626</td>
+<td data-label="Medicamento">FENITOÍNA SÓDICA</td>
+<td data-label="Concentração">100 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1473</td>
+<td data-label="Insumo">100627</td>
+<td data-label="Medicamento">FENITOÍNA SÓDICA</td>
+<td data-label="Concentração">50 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1483</td>
+<td data-label="Insumo">100628</td>
+<td data-label="Medicamento">FENOBARBITAL</td>
+<td data-label="Concentração">100 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1484</td>
+<td data-label="Insumo">100371</td>
+<td data-label="Medicamento">FENOBARBITAL</td>
+<td data-label="Concentração">100 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA COM 2ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1482</td>
+<td data-label="Insumo">100630</td>
+<td data-label="Medicamento">FENOBARBITAL 4%</td>
+<td data-label="Concentração">40 MG/ML</td>
+<td data-label="Forma Farmacêutica">SUSPENSÃO ORAL</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">2858</td>
+<td data-label="Insumo">100632</td>
+<td data-label="Medicamento">FENTANILA, CITRATO</td>
+<td data-label="Concentração">0,0785 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA C/ 2 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1503</td>
+<td data-label="Insumo">100633</td>
+<td data-label="Medicamento">FENTANILA, CITRATO</td>
+<td data-label="Concentração">0,0785 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO C/10 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1510</td>
+<td data-label="Insumo">100634</td>
+<td data-label="Medicamento">FITOMENADIONA (VITAMINA K)</td>
+<td data-label="Concentração">10MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações">Medicamento fotosenssível.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1511</td>
+<td data-label="Insumo">100635</td>
+<td data-label="Medicamento">FLUCONAZOL</td>
+<td data-label="Concentração">150 MG</td>
+<td data-label="Forma Farmacêutica">CÁPSULA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1524</td>
+<td data-label="Insumo">100636</td>
+<td data-label="Medicamento">FLUCONAZOL</td>
+<td data-label="Concentração">2 MG/ML</td>
+<td data-label="Forma Farmacêutica">BOLSA 100ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1540</td>
+<td data-label="Insumo">100637</td>
+<td data-label="Medicamento">FLUMAZENIL</td>
+<td data-label="Concentração">0,1 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">100639</td>
+<td data-label="Insumo">100639</td>
+<td data-label="Medicamento">FLUOXETINA, CLORIDRATO DE</td>
+<td data-label="Concentração">20 MG</td>
+<td data-label="Forma Farmacêutica">CAPSULA</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1563</td>
+<td data-label="Insumo">108507</td>
+<td data-label="Medicamento">FOLINATO DE CÁLCIO</td>
+<td data-label="Concentração">15 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909218</td>
+<td data-label="Insumo">100643</td>
+<td data-label="Medicamento">FOSFATO SÓDIO MONOBÁSICO+ FOSFATO DIBÁSICO DE SÓDIO</td>
+<td data-label="Concentração">160MG/ML+60MG/ML</td>
+<td data-label="Forma Farmacêutica">ENEMA - FRASACO 100ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">6108</td>
+<td data-label="Insumo">105432</td>
+<td data-label="Medicamento">FOSFATO TRICÁLCICO</td>
+<td data-label="Concentração">12,9 G</td>
+<td data-label="Forma Farmacêutica">FRASCO C/ 100 ML</td>
+<td data-label="Observações">Medicamento manipulado. Disponibilidade em 48 horas mediante a solicitação. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">2489</td>
+<td data-label="Insumo">100644</td>
+<td data-label="Medicamento">FRAÇÃO FOSFOLIPÍDICA DE PULMÃO PORCINO</td>
+<td data-label="Concentração">240 MG/3 ML</td>
+<td data-label="Forma Farmacêutica">FRASCO C/ 3 ML</td>
+<td data-label="Observações">Medicamento termolábil. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">1583</td>
+<td data-label="Insumo">100645</td>
+<td data-label="Medicamento">FUROSEMIDA</td>
+<td data-label="Concentração">10MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1576</td>
+<td data-label="Insumo">100646</td>
+<td data-label="Medicamento">FUROSEMIDA</td>
+<td data-label="Concentração">40 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1588</td>
+<td data-label="Insumo">100647</td>
+<td data-label="Medicamento">GANCICLOVIR</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">FRASCO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1601</td>
+<td data-label="Insumo">100650</td>
+<td data-label="Medicamento">GENTAMICINA, SULFATO DE</td>
+<td data-label="Concentração">40MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1623</td>
+<td data-label="Insumo">100653</td>
+<td data-label="Medicamento">GLICERINA</td>
+<td data-label="Concentração">12,00%</td>
+<td data-label="Forma Farmacêutica">FRASCO 500 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1669</td>
+<td data-label="Insumo">100662</td>
+<td data-label="Medicamento">GLICONATO DE CÁLCIO</td>
+<td data-label="Concentração">10,00%</td>
+<td data-label="Forma Farmacêutica">FLACONETE 10ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">1665</td>
+<td data-label="Insumo">100656</td>
+<td data-label="Medicamento">GLICOSE</td>
+<td data-label="Concentração">50,00%</td>
+<td data-label="Forma Farmacêutica">FLACONETE 10ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">1647</td>
+<td data-label="Insumo">100659</td>
+<td data-label="Medicamento">GLICOSE 5%, SOLUÇÃO DE</td>
+<td data-label="Concentração">5,00%</td>
+<td data-label="Forma Farmacêutica">SPGV 100 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1648</td>
+<td data-label="Insumo">100658</td>
+<td data-label="Medicamento">GLICOSE 5%, SOLUÇÃO DE</td>
+<td data-label="Concentração">5,00%</td>
+<td data-label="Forma Farmacêutica">SPGV  1000 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1655</td>
+<td data-label="Insumo">100660</td>
+<td data-label="Medicamento">GLICOSE 5%, SOLUÇÃO DE</td>
+<td data-label="Concentração">5,00%</td>
+<td data-label="Forma Farmacêutica">SPGV 250 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1660</td>
+<td data-label="Insumo">100661</td>
+<td data-label="Medicamento">GLICOSE 5%, SOLUÇÃO DE</td>
+<td data-label="Concentração">5,00%</td>
+<td data-label="Forma Farmacêutica">SPGV 500 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1675</td>
+<td data-label="Insumo">100664</td>
+<td data-label="Medicamento">HALOPERIDOL</td>
+<td data-label="Concentração">1 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">5166</td>
+<td data-label="Insumo">100663</td>
+<td data-label="Medicamento">HALOPERIDOL</td>
+<td data-label="Concentração">5 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1679</td>
+<td data-label="Insumo">100666</td>
+<td data-label="Medicamento">HALOPERIDOL</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1685</td>
+<td data-label="Insumo">100670</td>
+<td data-label="Medicamento">HEPARINA</td>
+<td data-label="Concentração">5000 UI/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA  0,25 ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">78918083</td>
+<td data-label="Insumo">100669</td>
+<td data-label="Medicamento">HEPARINA</td>
+<td data-label="Concentração">5000 UI/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO AMPOLA  5 ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">1694</td>
+<td data-label="Insumo">100671</td>
+<td data-label="Medicamento">HIDRALAZINA</td>
+<td data-label="Concentração">20 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1692</td>
+<td data-label="Insumo">100672</td>
+<td data-label="Medicamento">HIDRALAZINA</td>
+<td data-label="Concentração">25 MG</td>
+<td data-label="Forma Farmacêutica">DRÁGEA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">3124</td>
+<td data-label="Insumo">100673</td>
+<td data-label="Medicamento">HIDROCLOROTIAZIDA</td>
+<td data-label="Concentração">25 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">10011</td>
+<td data-label="Insumo">100674</td>
+<td data-label="Medicamento">HIDROCORTISONA, SUCCINATO SÓDICO</td>
+<td data-label="Concentração">100 MG</td>
+<td data-label="Forma Farmacêutica">FRASCO AMPOLA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5929</td>
+<td data-label="Insumo">100675</td>
+<td data-label="Medicamento">HIDROCORTISONA, SUCCINATO SÓDICO</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">FRASCO AMPOLA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5540</td>
+<td data-label="Insumo">100678</td>
+<td data-label="Medicamento">HIDRÓXIDO DE FERRO EV</td>
+<td data-label="Concentração">100 MG/5 ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 5ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908017</td>
+<td data-label="Insumo">105290</td>
+<td data-label="Medicamento">HIDROXIETILAMIDA 6%</td>
+<td data-label="Concentração">60MG/ML</td>
+<td data-label="Forma Farmacêutica">BOLSA C/ 500 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5060</td>
+<td data-label="Insumo">100682</td>
+<td data-label="Medicamento">IBUPROFENO</td>
+<td data-label="Concentração">50 MG/ML</td>
+<td data-label="Forma Farmacêutica">SUSPENSÃO ORAL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5865</td>
+<td data-label="Insumo">100683</td>
+<td data-label="Medicamento">IBUPROFENO</td>
+<td data-label="Concentração">600 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78916452</td>
+<td data-label="Insumo">100686</td>
+<td data-label="Medicamento">IMUNOGLOBULINA ANTI-RHO (D)</td>
+<td data-label="Concentração">300 MCG/1,5 ML</td>
+<td data-label="Forma Farmacêutica">FRASCO</td>
+<td data-label="Observações"> Medicamento termolábil. Programa Saúde da Mulher (SESA/PR).</td>
+</tr>
+<tr>
+<td data-label="Prescrição">1884</td>
+<td data-label="Insumo">100690</td>
+<td data-label="Medicamento">INSULINA NPH HUMANA</td>
+<td data-label="Concentração">100 UI/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1887</td>
+<td data-label="Insumo">100689</td>
+<td data-label="Medicamento">INSULINA REGULAR HUMANA</td>
+<td data-label="Concentração">100UI/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78942213</td>
+<td data-label="Insumo">133892</td>
+<td data-label="Medicamento">IODOPOLVIDONA 2,5%</td>
+<td data-label="Concentração">2,50%</td>
+<td data-label="Forma Farmacêutica">COLÍRIO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">430</td>
+<td data-label="Insumo">100694</td>
+<td data-label="Medicamento">IPRATRÓPIO, BROMETO DE</td>
+<td data-label="Concentração">0,25 MG/ML</td>
+<td data-label="Forma Farmacêutica">SOLUÇÃO INALATÓRIA 20ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">4015</td>
+<td data-label="Insumo">100701</td>
+<td data-label="Medicamento">ISOSSORBIDA, DINITRATO</td>
+<td data-label="Concentração">5 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO SUBLINGUAL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1940</td>
+<td data-label="Insumo">100698</td>
+<td data-label="Medicamento">ISOSSORBIDA, MONONITRATO</td>
+<td data-label="Concentração">10 MG/1 ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">100699</td>
+<td data-label="Insumo">100699</td>
+<td data-label="Medicamento">ISOSSORBIDA, MONONITRATO</td>
+<td data-label="Concentração">20 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5917</td>
+<td data-label="Insumo">100703</td>
+<td data-label="Medicamento">IVERMECTINA</td>
+<td data-label="Concentração">6 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1952</td>
+<td data-label="Insumo">100704</td>
+<td data-label="Medicamento">LACTULOSE</td>
+<td data-label="Concentração">667 MG/ML</td>
+<td data-label="Forma Farmacêutica">XAROPE</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">900347</td>
+<td data-label="Medicamento">LAMIVUDINA</td>
+<td data-label="Concentração">10MG/ML </td>
+<td data-label="Forma Farmacêutica">SOLUCAO</td>
+<td data-label="Observações">Profilaxia da transmissão vertical do HIV.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">4804</td>
+<td data-label="Medicamento">LAMIVUDINA + ZIDOVUDINA  </td>
+<td data-label="Concentração">150MG + 300MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">CESAF - PEP/Profilaxia pós exposição sexual (MS/SESA/PR). Tratamento disponibilizado integralmente . Medicamento não fracionado. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908804</td>
+<td data-label="Insumo">100708</td>
+<td data-label="Medicamento">LEVOFLOXACINO</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">BOLSA 100 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1969</td>
+<td data-label="Insumo">100710</td>
+<td data-label="Medicamento">LEVOMEPROMAZINA, MALEATO DE</td>
+<td data-label="Concentração">40 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO C/ 20 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">100711</td>
+<td data-label="Medicamento">LEVONORGESTREL </td>
+<td data-label="Concentração">0,75 MG </td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">CESAF - PEP/Profilaxia pós exposição sexual (MS/SESA/PR). Tratamento disponibilizado integralmente . Medicamento não fracionado. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">5866</td>
+<td data-label="Insumo">100715</td>
+<td data-label="Medicamento">LEVOTIROXINA SÓDICA</td>
+<td data-label="Concentração">25 MCG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">100716</td>
+<td data-label="Insumo">100716</td>
+<td data-label="Medicamento">LEVOTIROXINA SÓDICA</td>
+<td data-label="Concentração">50 MCG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2005</td>
+<td data-label="Insumo">100717</td>
+<td data-label="Medicamento">LIDOCAÍNA 10%</td>
+<td data-label="Concentração">100 MG/ML</td>
+<td data-label="Forma Farmacêutica">SPRAY FRASCO 50ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2039</td>
+<td data-label="Insumo">100718</td>
+<td data-label="Medicamento">LIDOCAÍNA 2%</td>
+<td data-label="Concentração">20 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2034</td>
+<td data-label="Insumo">100719</td>
+<td data-label="Medicamento">LIDOCAÍNA 2% CLORIDRATO DE + METILCELULOSE</td>
+<td data-label="Concentração">100MG+115MG/5G</td>
+<td data-label="Forma Farmacêutica">BISNAGA 30G</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2033</td>
+<td data-label="Insumo">100720</td>
+<td data-label="Medicamento">LIDOCAÍNA 2%, CLORIDRATO DE+ EPINEFRINA CRISTALIZADA</td>
+<td data-label="Concentração">20MG+0,005MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 20ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2037</td>
+<td data-label="Insumo">100721</td>
+<td data-label="Medicamento">LIDOCAÍNA, CLORIDRATO 2%</td>
+<td data-label="Concentração">20 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 20 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1992</td>
+<td data-label="Insumo">900050</td>
+<td data-label="Medicamento">LINEZOLIDA</td>
+<td data-label="Concentração">2 MG/ML</td>
+<td data-label="Forma Farmacêutica">BOLSA C/ 300 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5796</td>
+<td data-label="Insumo">100723</td>
+<td data-label="Medicamento">LORATADINA</td>
+<td data-label="Concentração">10 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5549</td>
+<td data-label="Insumo">100726</td>
+<td data-label="Medicamento">LOSARTANA POTÁSSICA</td>
+<td data-label="Concentração">50 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2075</td>
+<td data-label="Insumo">100727</td>
+<td data-label="Medicamento">MANITOL</td>
+<td data-label="Concentração">20 %</td>
+<td data-label="Forma Farmacêutica">250ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2118</td>
+<td data-label="Insumo">100731</td>
+<td data-label="Medicamento">MEROPENEM</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">FRASCO - PÓ</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78910412</td>
+<td data-label="Insumo">135057</td>
+<td data-label="Medicamento">METADONA</td>
+<td data-label="Concentração">10MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"> Medicamento indisponível (em processo de aquisição). Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">78924035</td>
+<td data-label="Insumo">135055</td>
+<td data-label="Medicamento">METADONA</td>
+<td data-label="Concentração">10MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA</td>
+<td data-label="Observações">Medicamento indisponível (em processo de aquisição). Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908113</td>
+<td data-label="Insumo">100732</td>
+<td data-label="Medicamento">METARAMINOL, BITARTARATO</td>
+<td data-label="Concentração">10 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2127</td>
+<td data-label="Insumo">100733</td>
+<td data-label="Medicamento">METFORMINA, CLORIDRATO DE</td>
+<td data-label="Concentração">850 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5496</td>
+<td data-label="Insumo">100734</td>
+<td data-label="Medicamento">METILDOPA</td>
+<td data-label="Concentração">250 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2068</td>
+<td data-label="Insumo">100736</td>
+<td data-label="Medicamento">METILERGOMETRINA</td>
+<td data-label="Concentração">0,2 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2142</td>
+<td data-label="Insumo">100738</td>
+<td data-label="Medicamento">METILPREDNISOLONA</td>
+<td data-label="Concentração">125 MG</td>
+<td data-label="Forma Farmacêutica">FRASCO - PÓ - 3 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2145</td>
+<td data-label="Insumo">100739</td>
+<td data-label="Medicamento">METILPREDNISOLONA</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">FRASCO - PÓ - 3 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909219</td>
+<td data-label="Insumo">100741</td>
+<td data-label="Medicamento">METOCLOPRAMIDA</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2872</td>
+<td data-label="Insumo">100743</td>
+<td data-label="Medicamento">METOPROLOL</td>
+<td data-label="Concentração">5 MG/5 ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909260</td>
+<td data-label="Insumo">100937</td>
+<td data-label="Medicamento">METOPROLOL SUCCINATO</td>
+<td data-label="Concentração">50 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2184</td>
+<td data-label="Insumo">100744</td>
+<td data-label="Medicamento">METRONIDAZOL</td>
+<td data-label="Concentração">100 MG/G</td>
+<td data-label="Forma Farmacêutica">GELEIA VAGINAL 50G</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2216</td>
+<td data-label="Insumo">100745</td>
+<td data-label="Medicamento">METRONIDAZOL</td>
+<td data-label="Concentração">250 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2192</td>
+<td data-label="Insumo">100748</td>
+<td data-label="Medicamento">METRONIDAZOL</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">BOLSA 100 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78910942</td>
+<td data-label="Insumo">112119</td>
+<td data-label="Medicamento">MICAFUNGINA</td>
+<td data-label="Concentração">100 MG</td>
+<td data-label="Forma Farmacêutica">PÓ LIOFILIZADO</td>
+<td data-label="Observações">Medicamento termolábil. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">2224</td>
+<td data-label="Insumo">100749</td>
+<td data-label="Medicamento">MICONAZOL, NITRATO DE</td>
+<td data-label="Concentração">20 MG/G</td>
+<td data-label="Forma Farmacêutica">CREME VAGINAL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908614</td>
+<td data-label="Insumo">100752</td>
+<td data-label="Medicamento">MIDAZOLAM, CLORIDRATO DE</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA C/ 10 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">2166</td>
+<td data-label="Insumo">100753</td>
+<td data-label="Medicamento">MIDAZOLAM, CLORIDRATO DE</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA C/ 3 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">78916497</td>
+<td data-label="Insumo">132776</td>
+<td data-label="Medicamento">MILRINONA, LACTATO</td>
+<td data-label="Concentração">1MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 10ML</td>
+<td data-label="Observações">Uso exclusivo para o setor UTI Neonatal.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">2236</td>
+<td data-label="Insumo">131277</td>
+<td data-label="Medicamento">MISOPROSTOL</td>
+<td data-label="Concentração">200 MCG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2237</td>
+<td data-label="Insumo">131278</td>
+<td data-label="Medicamento">MISOPROSTOL</td>
+<td data-label="Concentração">25 MCG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2245</td>
+<td data-label="Insumo">100757</td>
+<td data-label="Medicamento">MORFINA, SULFATO DE</td>
+<td data-label="Concentração">0,2 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA C/ 1 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">2244</td>
+<td data-label="Insumo">100756</td>
+<td data-label="Medicamento">MORFINA, SULFATO DE</td>
+<td data-label="Concentração">1 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA C/ 2 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">4087</td>
+<td data-label="Insumo">100758</td>
+<td data-label="Medicamento">MORFINA, SULFATO DE</td>
+<td data-label="Concentração">10 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA C/ 1 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">5910</td>
+<td data-label="Insumo">100762</td>
+<td data-label="Medicamento">N-BUTIL ESCOPOLAMINA, BUTILBROMETO DE</td>
+<td data-label="Concentração">20 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">969</td>
+<td data-label="Insumo">100760</td>
+<td data-label="Medicamento">NALBUFINA, CLORIDRATO DE</td>
+<td data-label="Concentração">10 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA C/ 1 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">2255</td>
+<td data-label="Insumo">100761</td>
+<td data-label="Medicamento">NALOXONA</td>
+<td data-label="Concentração">0,4 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">5764</td>
+<td data-label="Insumo">100764</td>
+<td data-label="Medicamento">NEOSTIGMINA</td>
+<td data-label="Concentração">0,5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição"></td>
+<td data-label="Insumo">4812</td>
+<td data-label="Medicamento">NEVIRAPINA</td>
+<td data-label="Concentração">10MG/ML </td>
+<td data-label="Forma Farmacêutica">SUSPENSÃO</td>
+<td data-label="Observações">CESAF - Profilaxia da transmissão vertical do HIV (MS/SESA/PR). </td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909220</td>
+<td data-label="Insumo">100766</td>
+<td data-label="Medicamento">NIFEDIPINO</td>
+<td data-label="Concentração">10 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">100768</td>
+<td data-label="Insumo">100768</td>
+<td data-label="Medicamento">NIMESULIDA</td>
+<td data-label="Concentração">100 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">100772</td>
+<td data-label="Insumo">100772</td>
+<td data-label="Medicamento">NISTATINA</td>
+<td data-label="Concentração">100.000 UI/ML</td>
+<td data-label="Forma Farmacêutica">SUSPENSÃO ORAL 50ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">3214</td>
+<td data-label="Insumo">100773</td>
+<td data-label="Medicamento">NISTATINA</td>
+<td data-label="Concentração">25.000 UI/G</td>
+<td data-label="Forma Farmacêutica">CREME VAGINAL 60G</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição"></td>
+<td data-label="Insumo">100771</td>
+<td data-label="Medicamento">NISTATINA + ÓXIDO DE ZINCO</td>
+<td data-label="Concentração">100.000 UI + 200 MG/G</td>
+<td data-label="Forma Farmacêutica">POMADA 60G</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">3181</td>
+<td data-label="Insumo">100774</td>
+<td data-label="Medicamento">NITROFURANTOÍNA</td>
+<td data-label="Concentração">100 MG</td>
+<td data-label="Forma Farmacêutica">CÁPSULA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">3142</td>
+<td data-label="Insumo">100775</td>
+<td data-label="Medicamento">NITROGLICERINA</td>
+<td data-label="Concentração">5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2345</td>
+<td data-label="Insumo">100776</td>
+<td data-label="Medicamento">NITROPRUSSIATO DE SÓDIO DIIDRATADO</td>
+<td data-label="Concentração">50 MG</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2351</td>
+<td data-label="Insumo">118867</td>
+<td data-label="Medicamento">NOREPINEFRINA</td>
+<td data-label="Concentração">2 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 4ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">2404</td>
+<td data-label="Insumo">100789</td>
+<td data-label="Medicamento">OCITOCINA</td>
+<td data-label="Concentração">5 UI/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1 ML</td>
+<td data-label="Observações">Medicamento termolábil. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909221</td>
+<td data-label="Insumo">100781</td>
+<td data-label="Medicamento">OCTREOTIDA</td>
+<td data-label="Concentração">0,1 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA C/ 1ML</td>
+<td data-label="Observações">Medicamento termolábil. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">100783</td>
+<td data-label="Insumo">100783</td>
+<td data-label="Medicamento">ÓLEO MINERAL</td>
+<td data-label="Concentração">100%</td>
+<td data-label="Forma Farmacêutica">FRASCO 100ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5842</td>
+<td data-label="Insumo">100784</td>
+<td data-label="Medicamento">OMEPRAZOL</td>
+<td data-label="Concentração">20 MG</td>
+<td data-label="Forma Farmacêutica">CÁPSULA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909222</td>
+<td data-label="Insumo">100785</td>
+<td data-label="Medicamento">OMEPRAZOL, SAL SÓDICO LIOFILIZADO</td>
+<td data-label="Concentração">40 MG</td>
+<td data-label="Forma Farmacêutica">FRASCO AMPOLA</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5941</td>
+<td data-label="Insumo">100786</td>
+<td data-label="Medicamento">ONDANSETRONA, CLORIDRATO DE</td>
+<td data-label="Concentração">2 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 4ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909454</td>
+<td data-label="Insumo">131683</td>
+<td data-label="Medicamento">OSELTAMIVIR</td>
+<td data-label="Concentração">30 MG</td>
+<td data-label="Forma Farmacêutica">CÁPSULA</td>
+<td data-label="Observações">CESAF - Influenza (MS/SESA/PR).</td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909455</td>
+<td data-label="Insumo">131685</td>
+<td data-label="Medicamento">OSELTAMIVIR</td>
+<td data-label="Concentração">45 MG</td>
+<td data-label="Forma Farmacêutica">CÁPSULA</td>
+<td data-label="Observações">CESAF - Influenza (MS/SESA/PR).</td>
+</tr>
+<tr>
+<td data-label="Prescrição">78907896</td>
+<td data-label="Insumo">131684</td>
+<td data-label="Medicamento">OSELTAMIVIR</td>
+<td data-label="Concentração">75 MG</td>
+<td data-label="Forma Farmacêutica">CÁPSULA</td>
+<td data-label="Observações">CESAF - Influenza (MS/SESA/PR).</td>
+</tr>
+<tr>
+<td data-label="Prescrição">2389</td>
+<td data-label="Insumo">100787</td>
+<td data-label="Medicamento">OXACILINA SÓDICA</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">INJETÁVEL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78925120</td>
+<td data-label="Insumo">133890</td>
+<td data-label="Medicamento">OXIBUPROCAÍNA, CLORIDRATO DE</td>
+<td data-label="Concentração">4 MG/ML</td>
+<td data-label="Forma Farmacêutica">"SOLUÇÃO OFTÁLMICA
+
+ "</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">100791</td>
+<td data-label="Insumo">100791</td>
+<td data-label="Medicamento">PARACETAMOL</td>
+<td data-label="Concentração">200 MG/ML</td>
+<td data-label="Forma Farmacêutica">SOLUÇÃO ORAL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5905</td>
+<td data-label="Insumo">100792</td>
+<td data-label="Medicamento">PARACETAMOL</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78934385</td>
+<td data-label="Insumo">134793</td>
+<td data-label="Medicamento">PICOSSULFATO DE SÓDIO OXIDO DE MAGNÉSIO ACIDO CÍTRICO ANIDRO</td>
+<td data-label="Concentração">10 MG 3,5 G 12 G</td>
+<td data-label="Forma Farmacêutica">SACHÊ EM PÓ</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2521</td>
+<td data-label="Insumo">100801</td>
+<td data-label="Medicamento">PIPERACILINA SÓDICA + TAZOBACTAN</td>
+<td data-label="Concentração">4G+500MG</td>
+<td data-label="Forma Farmacêutica">INJETÁVEL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2538</td>
+<td data-label="Insumo">119856</td>
+<td data-label="Medicamento">PIRIMETAMINA</td>
+<td data-label="Concentração">25 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">CESAF - Toxoplasmose (MS/SESA/PR). Disponibilidade conforme solicitação. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">2548</td>
+<td data-label="Insumo">100805</td>
+<td data-label="Medicamento">POLIESTIRENOSSULFONATO DE CÁLCIO</td>
+<td data-label="Concentração">900 MG</td>
+<td data-label="Forma Farmacêutica">PÓ</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2613</td>
+<td data-label="Insumo">100806</td>
+<td data-label="Medicamento">POLIMIXINA B</td>
+<td data-label="Concentração">500.000 UI</td>
+<td data-label="Forma Farmacêutica">FRASCO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">100812</td>
+<td data-label="Insumo">100812</td>
+<td data-label="Medicamento">PREDNISOLONA</td>
+<td data-label="Concentração">3 MG/ML</td>
+<td data-label="Forma Farmacêutica">SOLUÇÃO ORAL 60ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5924</td>
+<td data-label="Insumo">100815</td>
+<td data-label="Medicamento">PREDNISONA</td>
+<td data-label="Concentração">20 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2564</td>
+<td data-label="Insumo">100813</td>
+<td data-label="Medicamento">PREDNISONA</td>
+<td data-label="Concentração">5 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2591</td>
+<td data-label="Insumo">100817</td>
+<td data-label="Medicamento">PROMETAZINA, CLORIDRATO</td>
+<td data-label="Concentração">25 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 2ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2599</td>
+<td data-label="Insumo">100821</td>
+<td data-label="Medicamento">PROPOFOL</td>
+<td data-label="Concentração">10 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 20ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5170</td>
+<td data-label="Insumo">100822</td>
+<td data-label="Medicamento">PROPRANOLOL, CLORIDRATO DE</td>
+<td data-label="Concentração">40 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">974</td>
+<td data-label="Insumo">100823</td>
+<td data-label="Medicamento">PROTAMINA</td>
+<td data-label="Concentração">1000U I/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78917346</td>
+<td data-label="Insumo">900348</td>
+<td data-label="Medicamento">RALTEGRAVIR</td>
+<td data-label="Concentração">100 MG GRANULADO</td>
+<td data-label="Forma Farmacêutica">SACHÊ</td>
+<td data-label="Observações">CESAF - Profilaxia da transmissão vertical do HIV (MS/SESA/PR). </td>
+</tr>
+<tr>
+<td data-label="Prescrição">78916548</td>
+<td data-label="Insumo">134774</td>
+<td data-label="Medicamento">REMIFENTANILA</td>
+<td data-label="Concentração">2 MG</td>
+<td data-label="Forma Farmacêutica">PÓ LIOFILIZADO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">15</td>
+<td data-label="Insumo">100828</td>
+<td data-label="Medicamento">RETINOL, ACETATO DE+CLORANFENICOL+METIONINA+AMINOÁCIDOS</td>
+<td data-label="Concentração">"10.000UI+5MG+
+5MG+25MG"</td>
+<td data-label="Forma Farmacêutica">POMADA OFTÁLMICA 3,5G</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição"></td>
+<td data-label="Insumo">131615</td>
+<td data-label="Medicamento">RIFAMPICINA </td>
+<td data-label="Concentração"> 300 MG </td>
+<td data-label="Forma Farmacêutica">CAPSULA </td>
+<td data-label="Observações">CESAF - Tuberculose (MS/SESA/PR). Disponibilidade conforme solicitação. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909205</td>
+<td data-label="Insumo">131616</td>
+<td data-label="Medicamento">RIFAMPICINA + ISONIAZIDA + PIRAZINAMIDA + ETAMBUTOL</td>
+<td data-label="Concentração">"150MG+75MG+
+400MG+275MG"</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">CESAF - Tuberculose (MS/SESA/PR). Disponibilidade conforme solicitação. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">2667</td>
+<td data-label="Insumo">100829</td>
+<td data-label="Medicamento">RINGER LACTATO</td>
+<td data-label="Concentração"></td>
+<td data-label="Forma Farmacêutica">500 ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78911052</td>
+<td data-label="Insumo">100830</td>
+<td data-label="Medicamento">RISPERIDONA</td>
+<td data-label="Concentração">1 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">5306</td>
+<td data-label="Insumo">100832</td>
+<td data-label="Medicamento">ROPIVACAÍNA</td>
+<td data-label="Concentração">10 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 20ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">3138</td>
+<td data-label="Insumo">100833</td>
+<td data-label="Medicamento">ROPIVACAÍNA</td>
+<td data-label="Concentração">7,5 MG/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 20ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2695</td>
+<td data-label="Insumo">100836</td>
+<td data-label="Medicamento">SALBUTAMOL, SULFATO DE</td>
+<td data-label="Concentração">0,5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909168</td>
+<td data-label="Insumo">100837</td>
+<td data-label="Medicamento">SALBUTAMOL, SULFATO DE</td>
+<td data-label="Concentração">100 MCG/DOSE</td>
+<td data-label="Forma Farmacêutica">AEROSOL ORAL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2702</td>
+<td data-label="Insumo">131875</td>
+<td data-label="Medicamento">SEVOFLURANO</td>
+<td data-label="Concentração">1ML/ML</td>
+<td data-label="Forma Farmacêutica">FRASCO 250ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">1195</td>
+<td data-label="Insumo">100594</td>
+<td data-label="Medicamento">SIMETICONA</td>
+<td data-label="Concentração">75 MG/ML</td>
+<td data-label="Forma Farmacêutica">EMULSÃO ORAL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5785</td>
+<td data-label="Insumo">100843</td>
+<td data-label="Medicamento">SINVASTATINA</td>
+<td data-label="Concentração">20 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">3163</td>
+<td data-label="Insumo">106206</td>
+<td data-label="Medicamento">SUBGALATO DE BISMUTO MONOBÁSICO</td>
+<td data-label="Concentração">10G - ENVELOPE</td>
+<td data-label="Forma Farmacêutica">PÓ</td>
+<td data-label="Observações">Medicamento manipulado. Disponibilidade em 48 horas mediante a solicitação. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">2742</td>
+<td data-label="Insumo">100845</td>
+<td data-label="Medicamento">SULFADIAZINA</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">CESAF - Toxoplasmose (MS/SESA/PR). Disponibilidade conforme solicitação. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">2745</td>
+<td data-label="Insumo">100847</td>
+<td data-label="Medicamento">SULFADIAZINA DE PRATA</td>
+<td data-label="Concentração">10 MG/G</td>
+<td data-label="Forma Farmacêutica">CREME</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">3107</td>
+<td data-label="Insumo">100849</td>
+<td data-label="Medicamento">SULFAMETOXAZOL + TRIMETOPRIMA</td>
+<td data-label="Concentração">400MG+80MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2755</td>
+<td data-label="Insumo">100848</td>
+<td data-label="Medicamento">SULFAMETOXAZOL + TRIMETOPRIMA</td>
+<td data-label="Concentração">40MG+8MG/ML</td>
+<td data-label="Forma Farmacêutica">SUSPENSÃO ORAL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2751</td>
+<td data-label="Insumo">100850</td>
+<td data-label="Medicamento">SULFAMETOXAZOL + TRIMETOPRIMA</td>
+<td data-label="Concentração">80MG+16MG/ML</td>
+<td data-label="Forma Farmacêutica">INJETÁVEL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2810</td>
+<td data-label="Insumo">100851</td>
+<td data--label="Medicamento">SULFATO DE MAGNÉSIO</td>
+<td data-label="Concentração">10%</td>
+<td data-label="Forma Farmacêutica">FLACONETE 10ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">2063</td>
+<td data-label="Insumo">100852</td>
+<td data-label="Medicamento">SULFATO DE MAGNÉSIO</td>
+<td data-label="Concentração">50% - 500 MG/ML</td>
+<td data-label="Forma Farmacêutica">FLACONETE 10ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">2844</td>
+<td data-label="Insumo">100854</td>
+<td data-label="Medicamento">SULFATO FERROSO</td>
+<td data-label="Concentração">25 MG/ML</td>
+<td data-label="Forma Farmacêutica">SOLUÇÃO ORAL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5897</td>
+<td data-label="Insumo">100855</td>
+<td data-label="Medicamento">SULFATO FERROSO DE FE II</td>
+<td data-label="Concentração">40 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">936</td>
+<td data-label="Insumo">100857</td>
+<td data-label="Medicamento">SUXAMETÔNIO, CLORETO DE</td>
+<td data-label="Concentração">100 MG</td>
+<td data-label="Forma Farmacêutica">AMPOLA 5ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2818</td>
+<td data-label="Insumo">100861</td>
+<td data-label="Medicamento">TERBUTALINA</td>
+<td data-label="Concentração">0,5 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">2949</td>
+<td data-label="Insumo">100864</td>
+<td data-label="Medicamento">TIAMINA, CLORIDRATO</td>
+<td data-label="Concentração">300 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78927189</td>
+<td data-label="Insumo">137227</td>
+<td data-label="Medicamento">TIAMINA, CLORIDRATO DE + PIRIDOXINA, CLORIDRATO DE + CIANOCOBALAMina</td>
+<td data-label="Concentração">"100MG+100MG+
+5.000MCG"</td>
+<td data-label="Forma Farmacêutica">INJETÁVEL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5223</td>
+<td data-label="Insumo">112873</td>
+<td data-label="Medicamento">TIGECICLINA</td>
+<td data-label="Concentração">50 MG</td>
+<td data-label="Forma Farmacêutica">INJETÁVEL</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909224</td>
+<td data-label="Insumo">100872</td>
+<td data-label="Medicamento">TOBRAMICINA</td>
+<td data-label="Concentração">3 MG/ML</td>
+<td data-label="Forma Farmacêutica">SOLUÇÃO OFTÁLMICA 5ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">5596</td>
+<td data-label="Insumo">100873</td>
+<td data-label="Medicamento">TRAMADOL</td>
+<td data-label="Concentração">50 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">2979</td>
+<td data-label="Insumo">100874</td>
+<td data-label="Medicamento">TRAMADOL</td>
+<td data-label="Concentração">50 MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA C/ 2 ML</td>
+<td data-label="Observações">Medicamento Portaria nº 344, de 12 de maio de 1998.</td>
+</tr>
+<tr>
+<td data-label="Prescrição">2984</td>
+<td data-label="Insumo">100875</td>
+<td data-label="Medicamento">TROPICAMIDA</td>
+<td data-label="Concentração">1%</td>
+<td data-label="Forma Farmacêutica">SOLUÇÃO OFTÁLMICA 5ML</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78909225</td>
+<td data-label="Insumo">100876</td>
+<td data-label="Medicamento">VANCOMICINA</td>
+<td data-label="Concentração">500 MG</td>
+<td data-label="Forma Farmacêutica">FRASCO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">3049</td>
+<td data-label="Insumo">103374</td>
+<td data-label="Medicamento">VARFARINA SÓDICA</td>
+<td data-label="Concentração">5 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">78908617</td>
+<td data-label="Insumo">100877</td>
+<td data-label="Medicamento">VASOPRESSINA</td>
+<td data-label="Concentração">20 UI/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 1ML</td>
+<td data-label="Observações">Medicamento de Alta Vigilância. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">100881</td>
+<td data-label="Insumo">100881</td>
+<td data-label="Medicamento">VERAPAMIL</td>
+<td data-label="Concentração">80 MG</td>
+<td data-label="Forma Farmacêutica">COMPRIMIDO</td>
+<td data-label="Observações"></td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">-</td>
+<td data-label="Medicamento">ZIDOVUDINA</td>
+<td data-label="Concentração">1 %</td>
+<td data-label="Forma Farmacêutica"></td>
+<td data-label="Observações">CESAF - Profilaxia da transmissão vertical do HIV (MS/SESA/PR). </td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">-</td>
+<td data-label="Medicamento">ZIDOVUDINA </td>
+<td data-label="Concentração">10MG/ML</td>
+<td data-label="Forma Farmacêutica">AMPOLA 20 ML</td>
+<td data-label="Observações">CESAF - Profilaxia da transmissão vertical do HIV (MS/SESA/PR). </td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">-</td>
+<td data-label="Medicamento">PALIVIZUMABE</td>
+<td data-label="Concentração"></td>
+<td data-label="Forma Farmacêutica"></td>
+<td data-label="Observações">CESAF - Prevenção a Infecção pelo Vírus Sincicial Respiratório (MS/SESA/PR). Disponibilidade sazonal conforme protocolo estabelecido. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">100702</td>
+<td data-label="Medicamento">ITRACONAZOL</td>
+<td data-label="Concentração">100 MG</td>
+<td data-label="Forma Farmacêutica">CAPSULA</td>
+<td data-label="Observações">CESAF - (MS/SESA/PR). Disponibilidade conforme solicitação. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">100751</td>
+<td data-label="Medicamento">MIDAZOLAM, CLORIDRATO DE</td>
+<td data-label="Concentração">2 MG/ML</td>
+<td data-label="Forma Farmacêutica">SOLUCAO ORAL</td>
+<td data-label="Observações">Uso exclusivo setor Centro Cirúrgico. </td>
+</tr>
+<tr>
+<td data-label="Prescrição">-</td>
+<td data-label="Insumo">137075</td>
+<td data-label="Medicamento">OXIMETAZOLINA, CLORIDRATO  </td>
+<td data-label="Concentração">0,5 MG/ML</td>
+<td data-label="Forma Farmacêutica">SOLUÇÃO NASAL 10-15 ML</td>
+<td data-label="Observações"></td>
+</tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script>
+    // Função para atualizar as labels da tabela responsiva dinamicamente
+    function updateTableLabels() {
+        const table = document.getElementById('medTable');
+        const headers = Array.from(table.querySelectorAll('thead th')).map(th => th.textContent);
+        const rows = table.querySelectorAll('tbody tr');
+
+        rows.forEach(row => {
+            const cells = row.querySelectorAll('td');
+            cells.forEach((cell, index) => {
+                cell.setAttribute('data-label', headers[index]);
+            });
+        });
+    }
+  
+    // Filtro de pesquisa
+    document.getElementById("search").addEventListener("keyup", function() {
+      let input = this.value.toLowerCase();
+      let rows = document.querySelectorAll("#medTable tbody tr");
+
+      rows.forEach(row => {
+        let text = row.innerText.toLowerCase();
+        row.style.display = text.includes(input) ? "" : "none";
+      });
+    });
+
+    // Chama a função ao carregar a página e ao redimensionar
+    window.addEventListener('load', updateTableLabels);
+    window.addEventListener('resize', updateTableLabels);
+  </script>
+</body>
+</html>
